@@ -1,0 +1,26 @@
+.user-item {
+  cursor: pointer;
+  padding: 10px;
+  border: 2px solid #ccc;
+  margin: 5px 0;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  color: #103F75FF;
+;
+}
+
+.user-item:hover {
+  background-color: #D2CFCFFF;
+  border: 2px solid #103F75FF;
+; /* Добавляем цвет при наведении */*/
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Добавляем тень при наведении */*/
+}
+
+.user-item.selected {
+  background-color: #e6e6e6;
+  border: 2px solid #103F75FF;
+; /* Добавляем цвет при выборе */*/
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Добавляем тень при выборе */*/
+}
